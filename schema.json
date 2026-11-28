@@ -1,0 +1,139 @@
+{
+ "columns": [
+  {
+   "name": "record_id",
+   "type": "string",
+   "description": "Unique key: for a window regime, first day, last day and leave days (e.g. metropole-2025-05-29-2025-06-01-k1); for a vacation school-zone-first day-name."
+  },
+  {
+   "name": "record_type",
+   "type": "string",
+   "description": "break_window (leave window around public holidays) or school_vacation (one vacation of one zone)."
+  },
+  {
+   "name": "year",
+   "type": "integer",
+   "description": "Calendar year of the first day."
+  },
+  {
+   "name": "calendar",
+   "type": "string",
+   "description": "Public-holiday regime of a break_window: metropole or alsace-moselle; null for school_vacation."
+  },
+  {
+   "name": "kind",
+   "type": "string",
+   "description": "long_weekend (0 leave days), bridge (1 leave day) or extended_break (2 to 10); null for school_vacation."
+  },
+  {
+   "name": "start_date",
+   "type": "string",
+   "description": "First day (ISO date)."
+  },
+  {
+   "name": "end_date",
+   "type": "string",
+   "description": "Last day (ISO date); for a school vacation, the last day before classes resume."
+  },
+  {
+   "name": "start_weekday",
+   "type": "string",
+   "description": "Weekday of the first day."
+  },
+  {
+   "name": "end_weekday",
+   "type": "string",
+   "description": "Weekday of the last day."
+  },
+  {
+   "name": "length_days",
+   "type": "integer",
+   "description": "Total length in consecutive days."
+  },
+  {
+   "name": "leave_days",
+   "type": "integer",
+   "description": "Working days to take off inside the window (0 for a long weekend); null for school_vacation."
+  },
+  {
+   "name": "leave_dates",
+   "type": "array",
+   "description": "ISO dates of the working days to take off; null for school_vacation."
+  },
+  {
+   "name": "days_off_per_leave_day",
+   "type": "number",
+   "description": "length_days / leave_days; null when no leave is needed or for school_vacation."
+  },
+  {
+   "name": "is_best_for_leave_days",
+   "type": "boolean",
+   "description": "True for the longest window of its year, regime and number of leave days (ties all true); null for school_vacation."
+  },
+  {
+   "name": "holiday_names",
+   "type": "array",
+   "description": "Names of the public holidays inside the record, as published (French)."
+  },
+  {
+   "name": "holiday_dates",
+   "type": "array",
+   "description": "ISO dates of those public holidays."
+  },
+  {
+   "name": "school_zone",
+   "type": "string",
+   "description": "Zone A, B or C of a school_vacation; null for break_window."
+  },
+  {
+   "name": "vacation_name",
+   "type": "string",
+   "description": "Name of the school vacation (e.g. Vacances de Printemps, Pont de l'Ascension); null for break_window."
+  },
+  {
+   "name": "school_year",
+   "type": "string",
+   "description": "School year of the vacation (e.g. 2025-2026); null for break_window."
+  },
+  {
+   "name": "classes_resume_date",
+   "type": "string",
+   "description": "Date classes resume after the vacation (ISO); null for break_window."
+  },
+  {
+   "name": "overlap_days_zone_a",
+   "type": "integer",
+   "description": "Number of days of the record that fall in zone A school vacations; null when the school calendar does not cover the period."
+  },
+  {
+   "name": "overlap_days_zone_b",
+   "type": "integer",
+   "description": "Same for zone B."
+  },
+  {
+   "name": "overlap_days_zone_c",
+   "type": "integer",
+   "description": "Same for zone C."
+  },
+  {
+   "name": "term_leave_days_zone_a",
+   "type": "integer",
+   "description": "Leave days of the window that fall outside zone A vacations (class days a parent would miss); null for school_vacation or outside school coverage."
+  },
+  {
+   "name": "term_leave_days_zone_b",
+   "type": "integer",
+   "description": "Same for zone B."
+  },
+  {
+   "name": "term_leave_days_zone_c",
+   "type": "integer",
+   "description": "Same for zone C."
+  },
+  {
+   "name": "school_vacations",
+   "type": "array",
+   "description": "Zone-prefixed names of the school vacations overlapping the window (e.g. 'A: Vacances de Printemps'); null for school_vacation or outside school coverage."
+  }
+ ]
+}

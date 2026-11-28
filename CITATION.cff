@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "France Bridge Days, Leave Windows and School Holidays"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "French long weekends, bridge days (ponts) and the longest breaks for 1 to 10 days of leave, 2020-2030, with overlap against school vacations of zones A, B and C and the term-time days a parent would miss. Public holidays x school calendar. Pay per record."
+url: "https://apify.com/phonic_lily/france-bridge-days-and-school-holidays"
+repository-code: "https://github.com/adminglobalcostdata/france-bridge-days-and-school-holidays"
+date-released: 2026-11-28
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - france

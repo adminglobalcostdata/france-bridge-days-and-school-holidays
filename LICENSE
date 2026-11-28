@@ -1,0 +1,7 @@
+Data licence
+
+Licence: Open Licence 2.0 (Etalab) for both sources: public holidays (calendrier.api.gouv.fr) and the school calendar (data.education.gouv.fr, Ministère de l'Éducation nationale)
+
+Attribution: Sources: (1) calendrier.api.gouv.fr, Jours fériés en France (metropole and alsace-moselle regimes, years 2019 to 2031), Licence Ouverte / Open Licence 2.0; (2) Ministère de l'Éducation nationale (DNE), data.education.gouv.fr, dataset « Le calendrier scolaire » (fr-en-calendrier-scolaire, modified 2026-10-01), zones A, B and C, pupils, Licence Ouverte / Open Licence 2.0 (Etalab). Changes made: public holidays and school vacations combined by date; bridge days, leave windows, school-vacation overlap by zone and term-time leave days computed; vacation end dates converted from the resumption date to the last vacation day.
+
+The sample files in this repository are an extract of the dataset; the licence above applies to them.
