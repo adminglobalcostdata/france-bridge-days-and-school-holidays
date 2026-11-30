@@ -103,3 +103,7 @@ GitHub's *Cite this repository* button reads [`CITATION.cff`](CITATION.cff).
 
 ## Feedback
 Found an error or want a field added? Open an issue in this repository.
+
+## More open data APIs
+
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
